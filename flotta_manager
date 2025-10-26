@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Primo upload flotta manager"
+git branch -M main
+git remote add origin https://github.com/cspagnolo83/flotta_manager.git
+git push -u origin main
